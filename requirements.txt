@@ -1,0 +1,9 @@
+opencv-python
+easyocr
+PyQt5
+numpy
+Pillow
+transformers
+torch
+paddleocr
+pytesseract
